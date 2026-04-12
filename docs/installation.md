@@ -5,6 +5,7 @@
 - A supported device:
   - [Guition ESP32-S3 4848S040 (4")](/devices/esp32-s3-4848s040)
   - [Guition ESP32-P4 JC8012P4A1 (10.1")](/devices/esp32-p4-jc8012p4a1)
+  - [Guition ESP32-S3 JC3636K718 (1.85" round knob)](/devices/esp32-s3-jc3636k718)
 - [Home Assistant](https://www.home-assistant.io/) with at least one `media_player` entity
 - Google Chrome or Microsoft Edge (for the web installer)
 - A USB-C cable

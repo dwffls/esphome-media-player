@@ -27,6 +27,7 @@ A touchscreen media controller that shows album art and track info and lets you 
 |--------|------|-----|
 | [Guition ESP32-S3 4848S040](https://jtenniswood.github.io/esphome-media-player/devices/esp32-s3-4848s040) | 4" (480×480) | [AliExpress](https://s.click.aliexpress.com/e/_c3sIhvBv) |
 | [Guition ESP32-P4 JC8012P4A1](https://jtenniswood.github.io/esphome-media-player/devices/esp32-p4-jc8012p4a1) | 10.1" (1280×800) | [AliExpress](https://s.click.aliexpress.com/e/_c3wsnU43) |
+| [Guition ESP32-S3 JC3636K718](https://jtenniswood.github.io/esphome-media-player/devices/esp32-s3-jc3636k718) | 1.85" round knob (360×360) | [AliExpress](https://www.aliexpress.com/item/1005008045498498.html) |
 
 ---
 
