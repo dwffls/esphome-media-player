@@ -10,6 +10,7 @@ substitutions:
   artwork_size: "390"
   clock_cx: "195"
   clock_cy: "195"
+  track_info_duration_default: "5"
 
 packages:
   music: !include addon/music.yaml
