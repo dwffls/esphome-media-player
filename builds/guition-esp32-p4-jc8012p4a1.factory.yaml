@@ -3,11 +3,11 @@ packages:
 
 esphome:
   project:
-    name: jtenniswood.media-player
+    name: dwffls.media-player
     version: dev
 
 dashboard_import:
-  package_import_url: github://jtenniswood/esphome-media-player/guition-esp32-p4-jc8012p4a1/esphome.yaml@main
+  package_import_url: github://dwffls/esphome-media-player/guition-esp32-p4-jc8012p4a1/esphome.yaml@main
 
 update:
   - platform: esp32_hosted

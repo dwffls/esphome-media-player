@@ -5,7 +5,7 @@
 If your speaker has a source input — such as a **TV** (soundbars like Sonos Beam or Arc with HDMI) or **Line-in** (speakers and amps like Sonos Five, Play:5, Port, or Amp with a 3.5mm/RCA input) — the controller can display now-playing info from the media player connected to that input. This feature is entirely optional — the controller works without it.
 
 > [!WARNING]
-> This feature is in **beta**. If you encounter any issues, please [open an issue on GitHub](https://github.com/jtenniswood/esphome-media-player/issues).
+> This feature is in **beta**. If you encounter any issues, please [open an issue on GitHub](https://github.com/dwffls/esphome-media-player/issues).
 
 ## How it works
 

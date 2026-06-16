@@ -21,7 +21,7 @@ update:
   - platform: http_request
     id: firmware_update
     name: Firmware Update
-    source: https://jtenniswood.github.io/esphome-media-player/firmware/media-player-jc3636k718.manifest.json
+    source: https://dwffls.github.io/esphome-media-player/firmware/media-player-jc3636k718.manifest.json
     update_interval: never
     on_update_available:
       then:

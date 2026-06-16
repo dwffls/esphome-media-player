@@ -13,7 +13,7 @@ globals:
 external_components:
   - source:
       type: git
-      url: https://github.com/jtenniswood/esphome-media-player
+      url: https://github.com/dwffls/esphome-media-player
       ref: main
       path: components
     components: [online_image]
@@ -24,7 +24,7 @@ http_request:
   verify_ssl: ${ha_verify_ssl}
 
 image:
-  - file: "https://github.com/jtenniswood/esphome-media-player/raw/main/${device_slug}/assets/placeholder.png"
+  - file: "https://github.com/dwffls/esphome-media-player/raw/main/${device_slug}/assets/placeholder.png"
     id: album_art_placeholder
     type: RGB565
     byte_order: ${image_byte_order}

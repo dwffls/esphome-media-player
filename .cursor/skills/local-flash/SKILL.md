@@ -55,7 +55,7 @@ Docker on macOS has issues with Dropbox-synced volumes (file locking). Copy the 
 ```bash
 rm -rf /tmp/esphome-build
 rsync -a --exclude='.esphome' --exclude='node_modules' --exclude='.git' \
-  "/Users/jtenniswood/Library/CloudStorage/Dropbox/Git/esphome-media-player/" \
+  "/Users/dwffls/Library/CloudStorage/Dropbox/Git/esphome-media-player/" \
   /tmp/esphome-build/
 ```
 

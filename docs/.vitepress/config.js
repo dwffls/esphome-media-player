@@ -10,7 +10,7 @@ export default {
         'data-name': 'BMC-Widget',
         'data-cfasync': 'false',
         src: 'https://cdnjs.buymeacoffee.com/1.0.0/widget.prod.min.js',
-        'data-id': 'jtenniswood',
+        'data-id': 'dwffls',
         'data-description': 'Support me on Buy me a coffee!',
         'data-message': '',
         'data-color': '#FFDD00',
@@ -22,7 +22,7 @@ export default {
   ],
   themeConfig: {
     socialLinks: [
-      { icon: 'github', link: 'https://github.com/jtenniswood/esphome-media-player' },
+      { icon: 'github', link: 'https://github.com/dwffls/esphome-media-player' },
     ],
     sidebar: [
       {

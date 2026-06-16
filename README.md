@@ -16,7 +16,7 @@ A touchscreen media controller that shows album art and track info and lets you 
 - **Screensaver** — Day/night aware dimming and screen-off when paused
 - **Configurable from Home Assistant** — Media player, brightness, timeouts, track info duration; no reflashing
 
-*Full details: [Features](https://jtenniswood.github.io/esphome-media-player/features)*
+*Full details: [Features](https://dwffls.github.io/esphome-media-player/features)*
 
 
 ---
@@ -25,9 +25,9 @@ A touchscreen media controller that shows album art and track info and lets you 
 
 | Device | Size | Buy |
 |--------|------|-----|
-| [Guition ESP32-S3 4848S040](https://jtenniswood.github.io/esphome-media-player/devices/esp32-s3-4848s040) | 4" (480×480) | [AliExpress](https://s.click.aliexpress.com/e/_c3sIhvBv) |
-| [Guition ESP32-P4 JC8012P4A1](https://jtenniswood.github.io/esphome-media-player/devices/esp32-p4-jc8012p4a1) | 10.1" (1280×800) | [AliExpress](https://s.click.aliexpress.com/e/_c3wsnU43) |
-| [Guition ESP32-S3 JC3636K718](https://jtenniswood.github.io/esphome-media-player/devices/esp32-s3-jc3636k718) | 1.85" round knob (360×360) | [AliExpress](https://www.aliexpress.com/item/1005008045498498.html) |
+| [Guition ESP32-S3 4848S040](https://dwffls.github.io/esphome-media-player/devices/esp32-s3-4848s040) | 4" (480×480) | [AliExpress](https://s.click.aliexpress.com/e/_c3sIhvBv) |
+| [Guition ESP32-P4 JC8012P4A1](https://dwffls.github.io/esphome-media-player/devices/esp32-p4-jc8012p4a1) | 10.1" (1280×800) | [AliExpress](https://s.click.aliexpress.com/e/_c3wsnU43) |
+| [Guition ESP32-S3 JC3636K718](https://dwffls.github.io/esphome-media-player/devices/esp32-s3-jc3636k718) | 1.85" round knob (360×360) | [AliExpress](https://www.aliexpress.com/item/1005008045498498.html) |
 
 ---
 
@@ -35,7 +35,7 @@ A touchscreen media controller that shows album art and track info and lets you 
 
 If you find this project useful, consider buying me a coffee to support ongoing development!
 
-<a href="https://www.buymeacoffee.com/jtenniswood">
+<a href="https://www.buymeacoffee.com/dwffls">
   <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" height="50" />
 </a>
 
@@ -43,9 +43,9 @@ If you find this project useful, consider buying me a coffee to support ongoing 
 
 ## Getting Started
 
-The [documentation site](https://jtenniswood.github.io/esphome-media-player/) has the install guide, configurable settings, manual setup (ESPHome dashboard), and troubleshooting.
+The [documentation site](https://dwffls.github.io/esphome-media-player/) has the install guide, configurable settings, manual setup (ESPHome dashboard), and troubleshooting.
 
-<a href="https://jtenniswood.github.io/esphome-media-player/">
+<a href="https://dwffls.github.io/esphome-media-player/">
   <img src="https://img.shields.io/badge/Open_Documentation_%26_Installer-blue?style=for-the-badge&logo=esphome&logoColor=white" alt="Open Documentation & Installer" />
 </a>
 
@@ -53,7 +53,7 @@ The [documentation site](https://jtenniswood.github.io/esphome-media-player/) ha
 
 ## Feedback
 
-If you have any feedback or suggestions, please open an [issue](https://github.com/jtenniswood/esphome-media-player/issues).
+If you have any feedback or suggestions, please open an [issue](https://github.com/dwffls/esphome-media-player/issues).
 
 ---
 
@@ -72,4 +72,4 @@ If you have any feedback or suggestions, please open an [issue](https://github.c
 ![Guition ESP32-S3 example 4](docs/images/guition-esp32-s3-4848s040-example4.jpg)
 ![Guition ESP32-S3 volume controls](docs/images/guition-esp32-s3-4848s040-volume.jpg)
 
-More screenshots in the [documentation](https://jtenniswood.github.io/esphome-media-player/).
+More screenshots in the [documentation](https://dwffls.github.io/esphome-media-player/).

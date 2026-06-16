@@ -2,7 +2,7 @@
 
 A high-level look at what's planned for ESPHome Media Player. This is a living document — features may shift in priority as the project evolves.
 
-Have an idea? [Open a feature request](https://github.com/jtenniswood/esphome-media-player/issues/new) on GitHub.
+Have an idea? [Open a feature request](https://github.com/dwffls/esphome-media-player/issues/new) on GitHub.
 
 ## Planned
 

@@ -4,7 +4,7 @@ If you've gone through [Troubleshooting](/advanced/troubleshooting) and still ne
 
 ## Before you open an issue
 
-1. **Search existing issues** — your problem may already be reported or resolved: [GitHub Issues](https://github.com/jtenniswood/esphome-media-player/issues)
+1. **Search existing issues** — your problem may already be reported or resolved: [GitHub Issues](https://github.com/dwffls/esphome-media-player/issues)
 2. **Check you're on the latest firmware** — re-flash using the [web installer](/installation) to make sure you have the latest version.
 
 ## What to include
@@ -20,4 +20,4 @@ To help diagnose the problem quickly, include the following:
 
 ## Open an issue
 
-[Open a new issue on GitHub](https://github.com/jtenniswood/esphome-media-player/issues/new)
+[Open a new issue on GitHub](https://github.com/dwffls/esphome-media-player/issues/new)

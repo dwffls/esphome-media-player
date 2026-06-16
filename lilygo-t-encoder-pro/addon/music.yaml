@@ -21,7 +21,7 @@ http_request:
   verify_ssl: ${ha_verify_ssl}
 
 image:
-  - file: "https://github.com/jtenniswood/esphome-media-player/raw/main/guition-esp32-s3-4848s040/assets/placeholder.png"
+  - file: "https://github.com/dwffls/esphome-media-player/raw/main/guition-esp32-s3-4848s040/assets/placeholder.png"
     id: album_art_placeholder
     type: rgb565
 

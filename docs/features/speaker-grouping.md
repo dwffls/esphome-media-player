@@ -5,7 +5,7 @@ Control multi-room speaker groups directly from the touchscreen panel. The setti
 ![Speaker grouping panel](/images/guition-esp32-p4-jc8012p4a1-multi-speaker.jpg)
 
 > [!WARNING]
-> This feature is in **beta**. If you encounter any issues, please [open an issue on GitHub](https://github.com/jtenniswood/esphome-media-player/issues).
+> This feature is in **beta**. If you encounter any issues, please [open an issue on GitHub](https://github.com/dwffls/esphome-media-player/issues).
 
 ## How it works
 
@@ -57,7 +57,7 @@ You *must* restart Home Assistant in order for the new template to be loaded.
 ### Music Assistant (Experimental)
 
 > [!WARNING]
-> Music Assistant support is **experimental**. The template changed in MA 2.8 due to how players are now represented. Make sure you use the correct template for your version. If grouping does not work correctly with your player providers, please [open an issue](https://github.com/jtenniswood/esphome-media-player/issues).
+> Music Assistant support is **experimental**. The template changed in MA 2.8 due to how players are now represented. Make sure you use the correct template for your version. If grouping does not work correctly with your player providers, please [open an issue](https://github.com/dwffls/esphome-media-player/issues).
 
 #### MA 2.8+
 
