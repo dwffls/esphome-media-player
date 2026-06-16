@@ -1,0 +1,122 @@
+# =============================================================================
+# MUSIC DASHBOARD - HTTP request, album art image (390×390)
+# =============================================================================
+
+globals:
+  - id: artwork_retry_pending
+    type: bool
+    initial_value: 'false'
+
+external_components:
+  - source:
+      type: git
+      url: https://github.com/dwffls/esphome-media-player
+      ref: lilygo-t-encoder-pro
+      path: components
+    components: [online_image]
+    refresh: 1s
+
+http_request:
+  id: http_req
+  verify_ssl: ${ha_verify_ssl}
+
+image:
+  - file: "https://github.com/jtenniswood/esphome-media-player/raw/main/guition-esp32-s3-4848s040/assets/placeholder.png"
+    id: album_art_placeholder
+    type: rgb565
+
+online_image:
+  - url: "https://placehold.co/390x390/2d2d2d/555555"
+    id: album_art_background
+    format: AUTO
+    type: rgb565
+    placeholder: album_art_placeholder
+    resize: 390x390
+    on_download_finished:
+      - script.execute: apply_downloaded_artwork
+    on_error:
+      - script.execute: handle_artwork_error
+
+  - url: "https://placehold.co/390x390/2d2d2d/555555"
+    id: tv_art_background
+    format: AUTO
+    type: rgb565
+    placeholder: album_art_placeholder
+    resize: 390x390
+    on_download_finished:
+      - script.execute: apply_downloaded_artwork
+    on_error:
+      - script.execute: handle_artwork_error
+
+script:
+  - id: apply_downloaded_artwork
+    mode: restart
+    then:
+      - lvgl.widget.hide: artwork_error_label
+      - lambda: 'id(artwork_retry_pending) = false;'
+      - lambda: |-
+          auto *img = id(is_tv_mode) ? id(tv_art_background) : id(album_art_background);
+          int iw = img->get_width();
+          int ih = img->get_height();
+          auto *w = id(album_art_background_widget);
+          constexpr int display_size = 390;
+          int dim = (iw < ih) ? iw : ih;
+          if (!id(is_tv_mode) && dim > 0 && dim < display_size) {
+            int zoom = (256 * display_size + dim - 1) / dim;
+            lv_img_set_zoom(w, zoom);
+            lv_img_set_offset_x(w, 0);
+            lv_img_set_offset_y(w, 0);
+            lv_obj_set_size(w, iw, ih);
+            int offset = (display_size - dim) / 2;
+            lv_obj_set_pos(w, offset, offset);
+          } else {
+            lv_img_set_zoom(w, 256);
+            lv_img_set_offset_x(w, 0);
+            lv_img_set_offset_y(w, 0);
+            lv_obj_set_size(w, iw, ih);
+            lv_obj_set_pos(w, (display_size - iw) / 2, (display_size - ih) / 2);
+          }
+      - if:
+          condition:
+            lambda: 'return id(is_tv_mode);'
+          then:
+            - lvgl.image.update:
+                id: album_art_background_widget
+                src: tv_art_background
+          else:
+            - lvgl.image.update:
+                id: album_art_background_widget
+                src: album_art_background
+      - lvgl.widget.update:
+          id: album_art_background_widget
+          opa: 100%
+      - script.execute: extract_accent_color
+      - script.execute: start_hide_track_info_timer
+
+  - id: handle_artwork_error
+    mode: restart
+    then:
+      - lambda: |-
+          const std::string &url = id(is_tv_mode) ? id(last_tv_artwork_url) : id(last_artwork_url);
+          ESP_LOGW("artwork", "Artwork download failed: %s", url.c_str());
+      - lvgl.widget.update:
+          id: album_art_background_widget
+          opa: 0%
+      - if:
+          condition:
+            lambda: 'return !id(artwork_retry_pending);'
+          then:
+            - lambda: 'id(artwork_retry_pending) = true;'
+            - delay: 1s
+            - lambda: |-
+                auto *img = id(is_tv_mode) ? id(tv_art_background) : id(album_art_background);
+                const std::string &url = id(is_tv_mode) ? id(last_tv_artwork_url) : id(last_artwork_url);
+                if (!url.empty()) {
+                  ESP_LOGI("artwork", "Retrying artwork download: %s", url.c_str());
+                  img->set_url(url);
+                  img->update();
+                }
+          else:
+            - lambda: |-
+                id(artwork_retry_pending) = false;
+                ESP_LOGW("artwork", "Retry also failed — clearing stale artwork");

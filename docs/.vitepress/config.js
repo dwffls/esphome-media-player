@@ -38,6 +38,8 @@ export default {
         items: [
           { text: 'ESP32-S3 4848S040 (4")', link: '/devices/esp32-s3-4848s040' },
           { text: 'ESP32-P4 JC8012P4A1 (10.1")', link: '/devices/esp32-p4-jc8012p4a1' },
+          { text: 'ESP32-S3 JC3636K718 (1.85" round)', link: '/devices/esp32-s3-jc3636k718' },
+          { text: 'LilyGo T-Encoder Pro (1.53" round)', link: '/devices/lilygo-t-encoder-pro' },
         ],
       },
       {
